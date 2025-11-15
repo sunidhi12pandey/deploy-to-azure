@@ -3,7 +3,7 @@ on:
     pull_request:
       types: [labeled]
 jobs:
-  build:
+  build:e
     runs-on: ubuntu-latest
     if: contains(github.event.pull_request.labels.*.name, 'stage')
 
